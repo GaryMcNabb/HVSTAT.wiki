@@ -23,7 +23,7 @@
 * Added functions to export/import/delete monster database.
 * Added function to migrate localStorage database into IndexedDB database.
 
-### 'Setting' pane:
+### 'Settings' pane:
 
 * Removed execution time display.
 * 'General Options':

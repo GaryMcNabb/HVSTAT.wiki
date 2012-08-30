@@ -14,24 +14,24 @@
 * Algorithm to display monster's information has been changed.
 * The items that display in a monster pop-up window has been added.
 
-### 'Overview' pane
+### Overview pane
 
 * Removed 'Average execution time' section.
 
-### (NEW) 'Monster Stats' pane:
+### (NEW) Monster Stats pane:
 
 * Added functions to export/import/delete monster database.
 * Added function to migrate localStorage database into IndexedDB database.
 
-### 'Settings' pane:
+### Settings pane:
 
 * Removed execution time display.
-* 'General Options':
+* General Options:
   * Removed option 'Count page load time'.
-* 'Battle Enhancement':
+* Battle Enhancement:
   * Removed option 'Show monster resistances'.
     In order to show monster resistances, enable 'Record monster scan results' and 'Show monster resistances from database'.
-* 'Database Options':
+* Database Options:
   * Removed function 'Save Original Monsters'.
   * Removed function 'Assume Monster Stats'.
   * 'Save scan results' has been changed to 'Record monster scan results'.

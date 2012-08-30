@@ -1,13 +1,13 @@
 # Next release (planning)
 
-## Bug fixes:
+## Bug fixes
 
 * Script is no longer stopped when scanning monster.
 * Fixed bug that scan result is corrupted if a monster has 9 weaknesses or resistances.
 * Overcharge alert is no longer triggered when overcharge is not full.
 * HV logo no longer flashes with Firefox when 'Hide HV logo' option is enabled.
 
-## Changes:
+## Changes
 
 ### Battle screen
 
@@ -18,12 +18,12 @@
 
 * Removed 'Average execution time' section.
 
-### (NEW) Monster Stats pane:
+### (NEW) Monster Stats pane
 
 * Added functions to export/import/delete monster database.
 * Added function to migrate localStorage database into IndexedDB database.
 
-### Settings pane:
+### Settings pane
 
 * Removed execution time display.
 * General Options:
@@ -45,6 +45,6 @@
 * Monster owners are now recorded to the database.
 * Monster skill names are now recorded to the database.
 
-## Internal changes:
+## Internal changes
 
 * All codes related to monster have been rewritten.

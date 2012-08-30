@@ -2,7 +2,7 @@
 
 ## Bug fixes
 
-* Script is no longer stopped when scanning monster.
+* Script no longer hangs up when scanning monster.
 * Fixed bug that scan result is corrupted if a monster has 9 weaknesses or resistances.
 * Overcharge alert is no longer triggered when overcharge is not full.
 * HV logo no longer flashes with Firefox when 'Hide HV logo' option is enabled.

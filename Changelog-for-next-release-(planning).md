@@ -42,8 +42,8 @@
 * Monster database is now built on IndexedDB instead of localStorage.
 * Monster database on localStorage (HVMonsterDatabase) is no longer used.
 * Built-in database of official monsters has been removed.
-* Monster owners are now recorded in the database.
-* Monster skill names are now recorded in the database.
+* Monster owners are now recorded to the database.
+* Monster skill names are now recorded to the database.
 
 ## Internal changes:
 

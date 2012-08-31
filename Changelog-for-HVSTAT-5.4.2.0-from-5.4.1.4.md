@@ -3,7 +3,7 @@
 * Turn divider no longer divides scan reports.
 * Fixed a bug where magic crits weren't being shown as the right color
 when Alternate Highlighting is selected.
-* When the monster is alive, HP is displayed at least 1 instead of 0.
+* When a monster is alive, HP is displayed at least 1 instead of 0.
 * Fixed a bug that Spiritual proficiency in sidebar is incorrect when character gains Divine and/or Forbidden proficiency.
 * Script no longer hangs up when scanning monster.
 * Fixed a bug that scan result is corrupted if a monster has 9 weaknesses or resistances.

@@ -1,13 +1,20 @@
-# Next release (planning)
-
 ## Bug fixes
 
+* Turn divider no longer divides scan reports.
+* Fixed a bug where magic crits weren't being shown as the right color
+when Alternate Highlighting is selected.
+* When the monster is alive, HP is displayed at least 1 instead of 0.
+* Fixed a bug that Spiritual proficiency in sidebar is incorrect when character gains Divine and/or Forbidden proficiency.
 * Script no longer hangs up when scanning monster.
-* Fixed bug that scan result is corrupted if a monster has 9 weaknesses or resistances.
+* Fixed a bug that scan result is corrupted if a monster has 9 weaknesses or resistances.
 * Overcharge alert is no longer triggered when overcharge is not full.
 * HV logo no longer flashes with Firefox when "Hide HV logo" option is enabled.
 
 ## Changes
+
+### General
+
+* Become possible to re-offer in Snowflake's Shrine by pressing SPACE key with Chrome.
 
 ### Battle screen
 
@@ -29,7 +36,7 @@
 * General Options:
   * Removed option "Count page load time".
 * Battle Enhancement:
-  * Removed option "Show monster resistances".
+  * Removed option "Show monster resistances".  
     In order to show monster resistances, enable "Record monster scan results" and "Show monster resistances from database".
 * Database Options:
   * Removed function "Save Original Monsters".

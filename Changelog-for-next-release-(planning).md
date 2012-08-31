@@ -5,7 +5,7 @@
 * Script no longer hangs up when scanning monster.
 * Fixed bug that scan result is corrupted if a monster has 9 weaknesses or resistances.
 * Overcharge alert is no longer triggered when overcharge is not full.
-* HV logo no longer flashes with Firefox when 'Hide HV logo' option is enabled.
+* HV logo no longer flashes with Firefox when "Hide HV logo" option is enabled.
 
 ## Changes
 
@@ -16,7 +16,7 @@
 
 ### Overview pane
 
-* Removed 'Average execution time' section.
+* Removed "Average execution time" section.
 
 ### (NEW) Monster Stats pane
 
@@ -27,15 +27,15 @@
 
 * Removed execution time display.
 * General Options:
-  * Removed option 'Count page load time'.
+  * Removed option "Count page load time".
 * Battle Enhancement:
-  * Removed option 'Show monster resistances'.
-    In order to show monster resistances, enable 'Record monster scan results' and 'Show monster resistances from database'.
+  * Removed option "Show monster resistances".
+    In order to show monster resistances, enable "Record monster scan results" and "Show monster resistances from database".
 * Database Options:
-  * Removed function 'Save Original Monsters'.
-  * Removed function 'Assume Monster Stats'.
-  * 'Save scan results' has been changed to 'Record monster scan results'.
-  * Options to saving skills have been brought together as 'Record monster skills'.
+  * Removed function "Save Original Monsters".
+  * Removed function "Assume Monster Stats".
+  * "Save scan results" has been changed to "Record monster scan results".
+  * Options to saving skills have been brought together as "Record monster skills".
 
 ### Monster database
 

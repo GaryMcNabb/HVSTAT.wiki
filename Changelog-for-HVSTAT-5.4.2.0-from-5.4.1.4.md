@@ -50,7 +50,7 @@ when Alternate Highlighting is selected.
 * Monster database on localStorage (HVMonsterDatabase) is no longer used.
 * Built-in database of official monsters has been removed.
 * Monster owners are now recorded to the database.
-* Monster skill names are now recorded to the database.
+* Monster's skill names are now recorded to the database.
 * Debuff effects that reduce monster's defence when scanned are now recorded to the database. Target effects are as follows.
   * Imperiled
   * Deep Burns

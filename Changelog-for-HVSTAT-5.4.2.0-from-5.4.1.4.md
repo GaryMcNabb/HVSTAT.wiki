@@ -51,6 +51,7 @@ when Alternate Highlighting is selected.
 * Built-in database of official monsters has been removed.
 * Monster owners are now recorded to the database.
 * Monster's skill names are now recorded to the database.
+* Unnamed monster's skill will be not recorded to the database. (Probably. It could not be tested.)
 * Debuff effects that reduce monster's defence when scanned are now recorded to the database. Target effects are as follows.
   * Imperiled
   * Deep Burns

@@ -1,7 +1,7 @@
 Welcome to the HVSTAT wiki!
 
 # Changelog
-* [HVSTAT 5.4.2.0 from 5.4.1.4](Changelog-for-HVSTAT-5.4.2.0-from-5.4.1.4)
+* [5.4.2.0](Changelog-for-HVSTAT-5.4.2.0-from-5.4.1.4)
 
 # Git tips
 * [A successful Git branch model](http://nvie.com/posts/a-successful-git-branching-model/)

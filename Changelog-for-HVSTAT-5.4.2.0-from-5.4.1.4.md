@@ -1,5 +1,6 @@
-## Bug fixes
+Changelog for HVSTAT 5.4.2.0 from 5.4.1.4
 
+# Bug fixes
 * Turn divider no longer divides scan reports.
 * Fixed a bug where magic crits weren't being shown as the right color
 when Alternate Highlighting is selected.
@@ -10,42 +11,12 @@ when Alternate Highlighting is selected.
 * Overcharge alert is no longer triggered when overcharge is not full.
 * HV logo no longer flashes with Firefox when "Hide HV logo" option is enabled.
 
-## Changes
+# Changes
 
-### General
+## Execution time measurement
+* Execution time measurement function is obsolete.
 
-* Become possible to re-offer in Snowflake's Shrine by pressing SPACE key with Chrome.
-
-### Battle screen
-
-* Algorithm to display monster's information has been changed.
-* The items that display in a monster pop-up window has been added.
-
-### Overview pane
-
-* Removed "Average execution time" section.
-
-### (NEW) Monster Stats pane
-
-* Added functions to export/import/delete monster database.
-* Added function to migrate localStorage database into IndexedDB database.
-
-### Settings pane
-
-* Removed execution time display.
-* General Options:
-  * Removed option "Count page load time".
-* Battle Enhancement:
-  * Removed option "Show monster resistances".  
-    In order to show monster resistances, enable "Record monster scan results" and "Show monster resistances from database".
-* Database Options:
-  * Removed function "Save Original Monsters".
-  * Removed function "Assume Monster Stats".
-  * "Save scan results" has been changed to "Record monster scan results".
-  * Options to saving skills have been brought together as "Record monster skills".
-
-### Monster database
-
+## Monster database
 * Monster database is now built on IndexedDB instead of localStorage.
 * Monster database on localStorage (HVMonsterDatabase) is no longer used.
 * Built-in database of official monsters has been removed.
@@ -61,6 +32,38 @@ when Alternate Highlighting is selected.
   * Breached Defense
   * Blunted Attack
 
-## Internal changes
+## Battle screen
+* Algorithm to display monster information has been changed.
+* The items that display in a monster pop-up window has been added.
 
-* All codes related to monster have been rewritten.
+## HVSTAT screen
+### Overview pane
+* Removed "Average execution time" section.
+
+### (NEW) Monster Stats pane
+* Added functions to export/import/delete monster database.
+* Added a function to migrate localStorage database into IndexedDB database.
+
+### Settings pane
+* Removed execution time display.
+* General Options:
+  * Removed option "Count page load time".
+* Battle Enhancement:
+  * Added "Show Round Counter" option.
+  * Added "Show Powerup Box" option.
+  * Removed "Show monster resistances" option.  
+    In order to show monster resistances, enable "Record monster scan results" and "Show monster resistances from database".
+* Database Options:
+  * Removed "Save Original Monsters".
+  * Removed "Assume Monster Stats".
+  * "Save scan results" has been changed to "Record monster scan results".
+  * Options to saving skills have been brought together as "Record monster skills".
+
+## Other
+* Become possible to re-offer in Snowflake's Shrine by pressing SPACE key with Chrome.
+
+# Known issues
+
+## Known issues for Firefox
+* Scan/Skill hotkey will not work.
+* Monster information will not be shown when holding down the hotkey '1' - '0'.

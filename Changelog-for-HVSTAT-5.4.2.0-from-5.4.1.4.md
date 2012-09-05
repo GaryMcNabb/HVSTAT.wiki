@@ -1,6 +1,7 @@
 Changelog for HVSTAT 5.4.2.0 from 5.4.1.4
 
 # Bug fixes
+* (CANCELED) Player did no action when powerup gem icon is clicked if the item menu is opened.  
 * Turn divider no longer divides scan reports.
 * Fixed a bug where magic crits weren't being shown as the right color
 when Alternate Highlighting is selected.

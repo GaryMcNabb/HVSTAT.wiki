@@ -1,4 +1,4 @@
-Changelog for HVSTAT v5.4.2.0 from v5.4.1.4
+HVSTAT v5.4.2.0
 
 # Bug fixes
 * (CANCELED) Player did no action when powerup gem icon is clicked if the item menu is opened.  

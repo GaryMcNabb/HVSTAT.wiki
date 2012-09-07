@@ -1,6 +1,6 @@
 Welcome to the HVSTAT wiki!
 
-# Changelog
+# [Changelog](Changelog)
 * [v5.4.2.0](https://github.com/GaryMcNabb/HVSTAT/wiki/Changelog-for-HVSTAT-v5.4.2.0-from-v5.4.1.4)
 
 # Git tips

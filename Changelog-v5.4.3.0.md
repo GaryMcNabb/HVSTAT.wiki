@@ -9,6 +9,7 @@ Minor update version
   * Enable Orbital Friendship Cannon hotkeys
   * Enable Page Up/Down key on scrollable panes
   * Patch to enable Space key in the Shrine (Chrome only)
+* Grouped the options associated with the keyboard into "Keyboard Options".
 
 # Fixed issues for Firefox
 

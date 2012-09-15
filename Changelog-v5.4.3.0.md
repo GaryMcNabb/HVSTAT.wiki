@@ -6,7 +6,7 @@ Minor update version
 * Added function to be enable scrolling with the Page Up/Down key.
 * Added function to use Orbital Friendship Cannon with the hotkey '-'.
 * Added options below to Settings pane.
-  * Enable Orbital Friendship Cannon Hotkeys
+  * Enable Orbital Friendship Cannon hotkeys
   * Enable Page Up/Down key on scrollable panes
   * Patch to enable Space key in the Shrine (Chrome only)
 

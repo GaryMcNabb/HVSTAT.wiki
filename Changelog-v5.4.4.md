@@ -2,10 +2,9 @@ Minor update version
 
 # Bug fixes
 
-* Fixed bug that tags of equipments which are locked are lost
+* Fixed bug that tags of equipment which are locked are lost
   when equipment tags are shown on the moogle mail page.
-* Fixed bug that Effects Expiring Warnings which are displayed at the
-  end of a round are displayed at the start of the next round again.
+* Fixed bug that Effects Expiring Warnings are displayed at the end of a round.
 * Fixed a typo.
 
 # Changes

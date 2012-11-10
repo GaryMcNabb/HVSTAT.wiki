@@ -3,7 +3,7 @@ Minor update version
 # Bug fixes
 
 * Fixed the rounding of hit points of monsters
-* Fix bug that equipment tags don't work with Firefox
+* Fixed bug that equipment tags don't work with Firefox
 
 # Changes
 

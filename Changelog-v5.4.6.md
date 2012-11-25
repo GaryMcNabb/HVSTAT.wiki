@@ -3,7 +3,7 @@ Minor update version
 # Changes
 
 * Added New option: Automatically advance the round when "You are Victorious"  
-  (Because GaryMcNabb's No "You are Victorious" Popup script is not compatible with Firefox Edition, it has been integrated into the HV Stat.)  
+  (Because GaryMcNabb's No "You are Victorious" Popup script is not compatible under Firefox, it has been integrated into the HV Stat.)  
 
 # Bug fixes
 

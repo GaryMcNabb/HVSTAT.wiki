@@ -16,7 +16,7 @@ Minor update version
 
 # Resolved issues
 
-* _[Chrome][Firefox with Greasemonkey]_ Blinking of additional elements no longer occurs.
+* _[Chrome][Firefox with Greasemonkey]_ Blinking of additional elements almost no longer occurs.
 * _[Firefox]_ Effect Expiring Warnings will work when holding down hotkey '1' - '0'.
 
 # Known issues

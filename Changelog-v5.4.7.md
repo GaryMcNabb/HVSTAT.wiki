@@ -21,5 +21,6 @@ Minor update version
 
 # Known issues
 
-* _[Firefox with Scriptish]_ Blinking of additional elements still occurs.
+* _[Firefox with Scriptish]_ Blinking of additional elements still occurs.  
+  This cannot be resolved until [Scriptish's issue](https://github.com/scriptish/scriptish/issues/16) is resolved.
 * _[Chrome][Firefox with Scriptish]_ Combat turns are proceeded even if any alert is shown when holding down the hotkey '1' - '0'.

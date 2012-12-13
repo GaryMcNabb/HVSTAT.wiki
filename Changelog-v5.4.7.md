@@ -17,10 +17,10 @@ Minor update version
 # Resolved issues
 
 * _[Chrome][Firefox with Greasemonkey]_ Blinking of additional elements no longer occurs.
-* _[Firefox]_ Effect Expiring Warnings will work when holding down the hotkey '1' - '0'.
+* _[Firefox]_ Effect Expiring Warnings will work when holding down hotkey '1' - '0'.
 
 # Known issues
 
 * _[Firefox with Scriptish]_ Blinking of additional elements still occurs.  
   This cannot be resolved until [Scriptish's issue](https://github.com/scriptish/scriptish/issues/16) is resolved.
-* _[Chrome][Firefox with Scriptish]_ Combat turns are proceeded even if any alert is shown when holding down the hotkey '1' - '0'.
+* _[Chrome][Firefox with Scriptish]_ Combat turn is proceeded even if any alert is shown when holding down hotkey '1' - '0'.

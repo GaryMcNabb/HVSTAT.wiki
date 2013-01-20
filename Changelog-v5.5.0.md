@@ -5,7 +5,7 @@ Major update version
 ## Chrome
 1. Download .crx file.
 1. Open Extensions(chrome://extensions) page. 
-1. Drag and drop downloaded file onto Extensions page.
+1. Drag and drop downloaded file onto the Extensions page.
 
 ## Firefox
 1. Install GreaseMonkey or Scriptish in advance.

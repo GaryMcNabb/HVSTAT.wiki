@@ -21,7 +21,7 @@ Major update version
 
 # Bug fixes
 
-* Fixed bug of incorrect display of the option 'Show Battle Summary' (enbuged)
+* Fixed bug of incorrect display of option 'Show Battle Summary' (enbuged)
 * Fixed bug that Cure statistics are corrupted (enbuged)
 
 # Resolved issues

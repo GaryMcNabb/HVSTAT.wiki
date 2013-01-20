@@ -2,9 +2,9 @@ Major update version
 
 # How to install
 
-* Chrome
+## Chrome
 
-* Firefox
+## Firefox
 
 # Changes
 

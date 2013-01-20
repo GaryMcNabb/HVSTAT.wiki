@@ -30,6 +30,7 @@ Major update version
 * Removed delay when monster popup is being hidden
 * Removed curative proficiency to suit HV 0.73
 * Added highlighting when monsters evade, parry or resist
+* Fixed size of equipment tags
 
 # Bug fixes
 

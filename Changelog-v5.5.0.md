@@ -12,7 +12,7 @@ Major update version
 1. Download .zip file.
 1. Unzip download file.
 1. Drag and drop hvstat.user.js onto the Firefox page.  
-   Note: Files other than hvstat.user.js are also installed.
+   Note: Files other than hvstat.user.js will also be installed.
 
 # Improvements
 

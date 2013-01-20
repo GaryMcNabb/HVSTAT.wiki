@@ -3,6 +3,8 @@ Major update version
 # How to install
 
 ## Chrome
+1. Open Extensions(chrome://extensions) page. 
+1. Drag and drop .crx file onto Extensions page.
 
 ## Firefox
 
@@ -21,6 +23,7 @@ Major update version
 * Fixed horizontal position of monster popup
 * Removed delay when monster popup is being hidden
 * Removed curative proficiency to suit HV 0.73
+* Added highlighting when monsters evade, parry or resist
 
 # Bug fixes
 

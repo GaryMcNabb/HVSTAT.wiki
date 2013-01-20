@@ -3,10 +3,16 @@ Major update version
 # How to install
 
 ## Chrome
+1. Download .crx file.
 1. Open Extensions(chrome://extensions) page. 
-1. Drag and drop .crx file onto Extensions page.
+1. Drag and drop downloaded file onto Extensions page.
 
 ## Firefox
+1. Install GreaseMonkey or Scriptish in advance.
+1. Download .zip file.
+1. Unzip download file.
+1. Drag and drop hvstat.user.js onto the Firefox page.  
+   Note: Files other than hvstat.user.js are also installed.
 
 # Improvements
 

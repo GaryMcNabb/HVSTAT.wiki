@@ -14,7 +14,7 @@ Major update version
 * Changed tab name to 'Monster Database' from 'Monster Stats'
 * Arranged layouts of Arena Reward, Shrine, Monster Database and Settings pane
 * Fixed horizontal position of monster popup
-* Removed the delay when the monster popup is being hidden
+* Removed the delay when monster popup is being hidden
 * Monster skills will be shown even if monsters are not scanned
 * Removed curative proficiency to suit HV 0.73
 

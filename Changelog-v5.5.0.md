@@ -33,5 +33,5 @@ Major update version
 
 # Technical notes
 
-* HTML and CSS fragments that were embedded in JavaScript code are now separated to external resource files.
+* HTML and CSS fragments that were embedded in JavaScript code are now separated to external resource files. (Still in progress)
 * jQuery and jQuery UI is now dynamically loaded.

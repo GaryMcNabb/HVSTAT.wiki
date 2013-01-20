@@ -15,7 +15,7 @@ Major update version
 * Arranged layouts of Arena Reward, Shrine, Monster Database and Settings pane
 * Fixed horizontal position of monster popup
 * Removed delay when monster popup is being hidden
-* Monster skills will be shown even if monsters are not scanned
+* Monster skills recorded will be shown even if monsters are not scanned
 * Removed curative proficiency to suit HV 0.73
 
 # Bug fixes

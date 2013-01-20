@@ -6,17 +6,20 @@ Major update version
 
 ## Firefox
 
-# Changes
+# Improvements
 
 * Improved loading time
+* Added new option 'Adjust key event handling not to overrun when an alert is shown'
+* Monster skills recorded will be shown even if monsters are not scanned
+
+# Changes
+
 * Removed Crysfest
 * Removed option 'Use column view for item inventory'
-* Added new option 'Adjust key event handling not to overrun when an alert is shown'
-* Changed tab name to 'Monster Database' from 'Monster Stats'
+* Renamed tab to 'Monster Database' from 'Monster Stats'
 * Arranged layouts of Arena Reward, Shrine, Monster Database and Settings pane
 * Fixed horizontal position of monster popup
 * Removed delay when monster popup is being hidden
-* Monster skills recorded will be shown even if monsters are not scanned
 * Removed curative proficiency to suit HV 0.73
 
 # Bug fixes
@@ -28,9 +31,6 @@ Major update version
 
 * _[Firefox with Scriptish]_ Flickering of additional gadgets no longer occurs.
 * _[Chrome][Firefox with Scriptish]_ Combat turns no longer overrun when an alert is shown by enabling new option above.
-
-# Known issues
-
 
 # Technical notes
 

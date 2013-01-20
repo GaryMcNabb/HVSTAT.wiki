@@ -8,6 +8,7 @@ Major update version
 
 # Changes
 
+* Improved loading time
 * Removed Crysfest
 * Removed option 'Use column view for item inventory'
 * Added new option 'Adjust key event handling not to overrun when an alert is shown'

@@ -13,7 +13,7 @@ Major update version
 * Added new option 'Adjust key event handling not to overrun when an alert is shown'
 * Changed tab name to 'Monster Database' from 'Monster Stats'
 * Arranged layouts of Arena Reward, Shrine, Monster Database and Settings pane
-* fixed horizontal position of monster popup
+* Fixed horizontal position of monster popup
 * Removed the delay when the monster popup is being hidden
 * Monster skills will be shown even if monsters are not scanned
 * Removed curative proficiency to suit HV 0.73

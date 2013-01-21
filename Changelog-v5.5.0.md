@@ -31,6 +31,7 @@ Major update version
 * Removed curative proficiency to suit HV 0.73
 * Added highlighting when monsters evade, parry or resist
 * Fixed size of equipment tags
+* Tags of new equipments will be highlighted.
 
 # Bug fixes
 

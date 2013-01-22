@@ -25,7 +25,7 @@ Major update version
 * Removed Crysfest
 * Removed option 'Use column view for item inventory'
 * Renamed tab to 'Monster Database' from 'Monster Stats'
-* Arranged layouts of Arena Reward, Shrine, Monster Database and Settings pane
+* Arranged layouts of Arena Reward, Shrine and Settings pane
 * Fixed horizontal position of monster popup
 * Removed delay when monster popup is being hidden
 * Removed curative proficiency to suit HV 0.73

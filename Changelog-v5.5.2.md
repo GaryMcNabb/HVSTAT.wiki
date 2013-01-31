@@ -12,4 +12,4 @@ Minor update version
 # Bug fixes
 * Fixed bug that "Reset Overview" button is not shown (Regression)
 * Fixed bug that tracking start date is corrupted when add to/from backups (Regression)
-* Fixed bug that descriptions of effects are incorrect when mouse pointer is over duration/stack level badges.
+* Fixed bug that descriptions of effects are incorrect when mouse pointer is over duration/stack level badges

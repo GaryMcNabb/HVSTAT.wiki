@@ -1,3 +1,4 @@
+* [v5.5.2.1](https://github.com/GaryMcNabb/HVSTAT/wiki/Changelog-v5.5.2.1)
 * [v5.5.2](https://github.com/GaryMcNabb/HVSTAT/wiki/Changelog-v5.5.2)
 * [v5.5.1](https://github.com/GaryMcNabb/HVSTAT/wiki/Changelog-v5.5.1)
 * [v5.5.0.1](https://github.com/GaryMcNabb/HVSTAT/wiki/Changelog-v5.5.0.1)

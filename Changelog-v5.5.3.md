@@ -8,4 +8,4 @@ Minor update version
 
 # Bug fixes
 * Fixed bug that equipment tags disappear randomly when Inventory page is visited
-* Fixed bug that a JavaScript error occurs when hourly encounters finished
+* Fixed bug that a JavaScript error occurs when hourly encounters are finished

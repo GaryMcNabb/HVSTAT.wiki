@@ -8,4 +8,4 @@ Minor update version
 
 # Bug fixes
 * Fixed bug that equipment tags disappear randomly
-* Fixed bug that a JavaScript error occurs when finished hourly encounters
+* Fixed bug that a JavaScript error occurs when hourly encounters finished

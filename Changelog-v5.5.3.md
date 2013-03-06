@@ -7,5 +7,5 @@ Minor update version
   In order to avoid double work, settings information has removed.
 
 # Bug fixes
-* Fixed bug that equipment tags disappear randomly
+* Fixed bug that equipment tags disappear randomly when Inventory page is visited
 * Fixed bug that a JavaScript error occurs when hourly encounters finished

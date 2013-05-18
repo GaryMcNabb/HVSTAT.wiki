@@ -8,9 +8,8 @@ Minor update version
 * Monster's health points now is calculated from battle log.  
   (Calculated from the HP gauge as usual when the error becomes large)
 
-# Bug fixes
-* Monster's skills are recorded to the database even if Spark of Life or Spirit Shield works.
-
 # Known issues
 * Battle Stats, Item Drops and Effect Expiring Warnings are still not support the new version.
-  They will be supported step by step in future releases.
+* Monster's skills are not recorded to the database due to the change of the format of battle log.
+
+The issues will be supported step by step in future releases.

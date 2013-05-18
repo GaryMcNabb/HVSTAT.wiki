@@ -2,7 +2,7 @@ Minor update version
 
 # Changes
 * Modified to work on HV 0.76 (Partially contributed from m42a)
-* Tweaked horizontal position of HV STAT icon
+* Tweaked the horizontal position of HV STAT icon
 * Spiritual proficiency has been removed.
 * The position of the Scan/Skill buttons has been changed from the left side to the right side of the monsters in order to avoid overlap with other displays.
 * Monster's health points now is calculated from battle log.  

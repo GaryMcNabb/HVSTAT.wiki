@@ -9,7 +9,7 @@ Minor update version
   (Calculated from the HP gauge as usual when the error becomes large)
 
 # Known issues
-* Battle Stats, Item Drops and Effect Expiring Warnings are still not support the new version.
+* Battle Stats, Item Drops and Effect Expiring Warnings do still not support the new version.
 * Monster's skills are not recorded to the database due to the change of the format of battle log.
 
 These issues will be supported step by step in future releases.

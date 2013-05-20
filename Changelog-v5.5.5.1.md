@@ -4,4 +4,4 @@ Bug fix version
 
 * Fixed bug that Round Counter is not shown  (Contributed from m42a)
 * Fixed the position of HV STAT icon to avoid overlap with Moogle Mail notification
-* Fixed bug that Monster Status Display is misaligned if using HV Font
+* Fixed a problem that Monster Status Display is misaligned if using HV Font

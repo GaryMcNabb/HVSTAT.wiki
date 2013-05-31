@@ -27,7 +27,7 @@ Major update version
   * Added 'Elixers' and removed 'Ability Points'
 * Database tab
   * Renamed the tab to 'Database' from 'Monster Database'
-  * Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
+  * Item drops and equipment drops will be stored on Indexeddb. They can be exported and imported.
 * Settings tab
   * Renamed the option 'Track Drops' from 'Track Item Drops'
   * Removed the option 'Track Arena Rewards'

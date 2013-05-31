@@ -4,13 +4,16 @@ Major update version
 
 * Drop tracking system was completely redesigned.
 * Added built-in support for migrations from older versions (Contributed from m42a)
-* Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
+* Added support for the HV Font Engine
 
 # Changes
 
 * Renamed the tab to 'Drops' from 'Item Drops'
 * Renamed the tab to 'Database' from 'Monster Database'
-* Item drop statistics and equipment drops will be recorded on Indexeddb. They can be exported and imported on the Database tab.
+* Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
+* Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
+* Removed obsolete difficulties
+* The limitations of using the HV Font Engine are removed.
 
 # Bug fixes
 

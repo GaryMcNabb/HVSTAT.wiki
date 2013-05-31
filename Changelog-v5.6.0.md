@@ -17,7 +17,7 @@ Major update version
   * The limitations of using the HV Font Engine are removed.
 * Warning System
   * Alerts are no longer shown when you use a Mystic Gem if the option "Alert when channeling is gained" is on.
-  * Effect Expiring Warnings of Chain 1 and Chain 2 are no longer shown if the related skill is not available.
+  * Effect expiring warnings of Chain 1 and Chain 2 are no longer shown if the related skill is not available.
 
 * Drops tab
   * Renamed the tab to 'Drops' from 'Item Drops'

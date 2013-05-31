@@ -22,7 +22,7 @@ Major update version
 * Drops tab
   * Renamed the tab to 'Drops' from 'Item Drops'
   * New items from HV 0.76 are supported.
-  * Drop statistics report can be narrowd down by the dropdown lists.
+  * Drop statistics report can be narrowed down by the dropdown lists.
 * Shrine tab
   * Added 'Elixers' and removed 'Ability Points'
 * Database tab

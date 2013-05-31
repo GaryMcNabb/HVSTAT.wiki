@@ -10,6 +10,10 @@ Major update version
 
 * Renamed the tab to 'Drops' from 'Item Drops'
 * Renamed the tab to 'Database' from 'Monster Database'
+* Renamed the option 'Track Drops' from 'Track Item Drops'
+* The option 'Track Arena Rewards' is removed and the function is integrated to the option 'Track Drops'.
+* The tab 'Arena Rewards' is removed and the function is integrated to the tab 'Drops'.
+* Drop statistics report can be narrowd down by the dropdown of 'Obtained From', 'Difficulty' and 'Battle Type'.
 * Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
 * Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
 * Removed obsolete difficulties

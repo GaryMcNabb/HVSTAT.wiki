@@ -9,22 +9,27 @@ Major update version
 # Changes
 
 * General
+  * The width of the HV STAT dialog was expanded a bit.
   * The tab 'Arena Rewards' is removed and the function is integrated to the tab 'Drops'.
   * Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
   * Removed obsolete difficulties
   * The limitations of using the HV Font Engine are removed.
-  * Alerts are no longer show when using a Mystic Gem if the option "Alert when channeling is gained" is on.
+* Warning System
+  * Alerts are no longer shown when using a Mystic Gem if the option "Alert when channeling is gained" is on.
+  * Effect Expiring Warnings of Chain 1 and Chain 2 are no longer shown if the related skill is not available.
+
 * Drops tab
   * Renamed the tab to 'Drops' from 'Item Drops'
   * New items from HV 0.76 are supported.
   * Drop statistics report can be narrowd down by the dropdown lists.
+* Shrine tab
+  * Added 'Elixers' and removed 'Ability Points'
 * Database tab
   * Renamed the tab to 'Database' from 'Monster Database'
   * Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
 * Settings tab
   * Renamed the option 'Track Drops' from 'Track Item Drops'
   * The option 'Track Arena Rewards' is removed and the function is integrated to the option 'Track Drops'.
-
 
 # Resolved issues
 

@@ -34,7 +34,7 @@ Major update version
 # Resolved issues
 
 * Monster's skills will be recorded to the database.
-* Warnings when Absorbing Ward has triggered will work.
+* Alerts when Absorbing Ward triggers will work.
 * Warnings before starting Challenges will work.
 
 # Known issues

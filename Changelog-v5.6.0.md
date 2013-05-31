@@ -8,18 +8,23 @@ Major update version
 
 # Changes
 
-* Renamed the tab to 'Drops' from 'Item Drops'
-* Renamed the tab to 'Database' from 'Monster Database'
-* Renamed the option 'Track Drops' from 'Track Item Drops'
-* The option 'Track Arena Rewards' is removed and the function is integrated to the option 'Track Drops'.
-* The tab 'Arena Rewards' is removed and the function is integrated to the tab 'Drops'.
-* Drop statistics report can be narrowd down by the dropdown of 'Obtained From', 'Difficulty' and 'Battle Type'.
-* Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
-* Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
-* Removed obsolete difficulties
-* The limitations of using the HV Font Engine are removed.
+* General
+  * The tab 'Arena Rewards' is removed and the function is integrated to the tab 'Drops'.
+  * Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
+  * Removed obsolete difficulties
+  * The limitations of using the HV Font Engine are removed.
+  * Alerts are no longer show when using a Mystic Gem if the option "Alert when channeling is gained" is on.
+* Drops tab
+  * Renamed the tab to 'Drops' from 'Item Drops'
+  * New items from HV 0.76 are supported.
+  * Drop statistics report can be narrowd down by the dropdown lists.
+* Database tab
+  * Renamed the tab to 'Database' from 'Monster Database'
+  * Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
+* Settings tab
+  * Renamed the option 'Track Drops' from 'Track Item Drops'
+  * The option 'Track Arena Rewards' is removed and the function is integrated to the option 'Track Drops'.
 
-# Bug fixes
 
 # Resolved issues
 

@@ -11,7 +11,7 @@ Major update version
 
 * General
   * The width of the HV STAT dialog was expanded a bit.
-  * The tab 'Arena Rewards' is removed and the function is integrated to the tab 'Drops'.
+  * The tab 'Arena Rewards' was removed and the function was integrated to the tab 'Drops'.
   * Past events in battle log that skipped due to some browser issues will be processed. (Contributed from m42a)
   * Removed obsolete difficulties
   * The limitations of using the HV Font Engine are removed.
@@ -30,7 +30,7 @@ Major update version
   * Item drops and equipment drops will be recorded on Indexeddb. They can be exported and imported.
 * Settings tab
   * Renamed the option 'Track Drops' from 'Track Item Drops'
-  * The option 'Track Arena Rewards' is removed and the function is integrated to the option 'Track Drops'.
+  * Removed the option 'Track Arena Rewards'
 
 # Resolved issues
 

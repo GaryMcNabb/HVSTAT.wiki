@@ -13,7 +13,7 @@ Minor update version
   * Arranged settings for Effect Expiring Warnings to support HV 0.76
 
 # Bug fixes
-* Fixed bug that drop stats of Scroll of the Avatar are not displayed
+* Fixed bug that drop stats of Scroll of the Avatar is not displayed
 * Fixed regression of initialization for localStorage items
 
 # Known issues

@@ -2,13 +2,13 @@ Minor update version
 
 # Changes
 * General
-  * Fixed the functions that are related credits to support HV 0.76.i
+  * Fixed the drop tracking function to support HV 0.76.i
 * Warning System
   * Overcharge alerts are no longer shown when Spirit Stance is enabled.
 * Overview tab
   * Grindfests and Item Worlds is added in the report of credits.
 * Drops tab
-  * Fixed to support HV 0.76.i
+  * Added credits display
 * Settings tab
   * Arranged settings for Effect Expiring Warnings to support HV 0.76
 

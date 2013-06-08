@@ -3,7 +3,7 @@ Major update version
 # Improvements
 
 * The drop tracking system was completely redesigned.  
-  **Not that the data of drops and rewards for older versions will be cleared.**
+  **Note that the data of drops and rewards for older versions will be cleared.**
 * Added built-in support for migrations from older versions (Contributed from m42a)
 * Added support for the HV Font Engine
 

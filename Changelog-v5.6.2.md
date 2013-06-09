@@ -6,6 +6,7 @@ Minor update version
 * Drops tab
   * Arranged the layout of Overall Stats
   * The items of Overall Stats are divided and highlighted according to the color of the drops.
+  * Equipments are also highlighted.
 
 # Bug fixes
 * Fixed bug that count and QTY/AMT of drops are made up incorrectly when monsters drop same stuff at a time

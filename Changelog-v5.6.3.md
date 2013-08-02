@@ -16,3 +16,4 @@ Minor update version
 
 # Known issues
 * Battle Stats does still not support HV 0.76.
+* Happy Pills from artifact rewards are not tracked.

@@ -11,7 +11,7 @@ Minor update version
      * Removed 'Soul' sub option from the option "Hide specific weaknesses/resitances"
 
 # Bug fixes
-* Removed debug outputs which cause slowdown in Chrome 29
+* Removed debug outputs which cause slowdown
 
 # Resolved issues
 * Powerup icons no longer disappear while holding down hotkeys in Chrome 29.

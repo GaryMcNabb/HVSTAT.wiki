@@ -22,6 +22,7 @@ Opera
 ---------------------------
 First, you will need to install this extension (it allows you to install Chrome Webstore extensions):
 https://addons.opera.com/en/extensions/details/download-chrome-extension-9/
+
 Install from the the Chrome Webstore:
 https://chrome.google.com/webstore/detail/hv-statistics-tracking-an/aefijonlakbifoljekmenlldhoopafkd
 

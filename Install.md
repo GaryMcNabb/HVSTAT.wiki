@@ -9,7 +9,7 @@ https://chrome.google.com/webstore/detail/hv-statistics-tracking-an/aefijonlakbi
 [Update]
 Goto your extensions tab: chrome://extensions/
 Click "Update extensions now"
-You will need to enable the extension again since it's requesting permission for alt.hentaiverse.org.
+Double check the extension is updated (it's version number will change) and that it's enabled (if a release needs additional permissions, chrome will automatically disable the extension).
 
 Should the store link not work, scroll down for alternative methods for installation.
 

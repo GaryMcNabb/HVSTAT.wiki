@@ -33,9 +33,10 @@ You will need to visit the Extension page to enable the extension.
 
 Chrome [Webstore]
 ---------------------------
-Simply install from the Webstore here:
-https://chrome.google.com/webstore/detail/hv-statistics-tracking-an/aefijonlakbifoljekmenlldhoopafkd - warning, outdated. Last updated to version 5.6.8.2 on February 8, 2015. Use manual install instead if this has not been fixed.
-https://chrome.google.com/webstore/detail/hv-statistics-tracking-an/pgeihondijmodiffafieeiahphjaeaef - warning, outdated. Last updated to version 5.7.0 on August 26, 2017. Use manual install instead if this has not been fixed.
+Simply install from the Webstore. Using one of those links below:
+
+* https://chrome.google.com/webstore/detail/hv-statistics-tracking-an/aefijonlakbifoljekmenlldhoopafkd - warning, outdated. Last updated to version 5.6.8.2 on February 8, 2015. Use manual install instead if this has not been fixed.
+* https://chrome.google.com/webstore/detail/hv-statistics-tracking-an/pgeihondijmodiffafieeiahphjaeaef - warning, outdated. Last updated to version 5.7.0 on August 26, 2017. Use manual install instead if this has not been fixed.
 
 **Updating Webstore Install**
 
